@@ -1,0 +1,10 @@
+{
+  "name": "xkrumaqworkspaces",
+  "version": "1.0.0",
+  "description": "xkrumaqworkspaces project",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "license": "MIT"
+}
